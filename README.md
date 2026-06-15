@@ -1,5 +1,7 @@
 # 包工头模式 · foreman-mode
 
+![封面](cards/card-1.png)
+
 > 一个 Claude Code / Claude Agent skill：让又贵又娇气的 Claude **别去搬砖**，改当**包工头**——出工单、验收、写返工单；脏活累活外包给便宜皮实的 Kimi、Codex。
 
 Claude 是真好用，但两件事让人肉疼：**贵**，还**老封号**。
@@ -23,7 +25,7 @@ Claude 是真好用，但两件事让人肉疼：**贵**，还**老封号**。
 
 **Claude Code（CLI / 桌面端）：**
 ```bash
-git clone https://github.com/<your-name>/foreman-mode-skill.git
+git clone https://github.com/PPX995/foreman-mode-skill.git
 cp -r foreman-mode-skill/.claude/skills/foreman-mode ~/.claude/skills/
 ```
 
@@ -57,6 +59,10 @@ Claude 会：
 | **Kimi** | 资料 / 图片收集、研究、文案池 | 任何能联网搜的 AI 都行 |
 
 不限于 Kimi / Codex，能力对得上的外部 AI 都能套用，按「擅长什么派什么」分工即可。
+
+## 配图
+
+`cards/` 里是这套思路的小红书图文（8 张，1242×1656），`cards/cards.html` 是源文件，想改文案/配色直接编辑后用浏览器重新截图即可。
 
 ## License
 

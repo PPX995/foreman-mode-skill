@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1242px;height:1656px;overflow:hidden;background:#fff}
+.page{display:none;width:1242px;height:1656px;background:#fafaf7;
+  font-family:-apple-system,"PingFang SC","Source Han Sans SC","Noto Sans CJK SC",sans-serif;
+  color:#111;padding:140px 120px;flex-direction:column;justify-content:center;position:relative}
+.page:target,body[data-default] .page#p1{display:flex}
+.pg{position:absolute;top:90px;right:110px;font-size:46px;letter-spacing:.1em;color:#cfcfcf}
+.tag{position:absolute;top:90px;left:120px;font-size:46px;letter-spacing:.05em;color:#9a9a9a}
+.gn{color:#2f7d0a}
+.hl{background:#c9ff3d;padding:2px 22px;border-radius:14px;color:#1a1a1a}
+.big{font-size:138px;font-weight:600;line-height:1.2}
+.mid{font-size:96px;font-weight:600;line-height:1.25}
+.sm{font-size:62px;color:#666;line-height:1.6}
+.li{font-size:70px;color:#1a1a1a;line-height:1.5;margin:40px 0}
+.row{display:flex;gap:46px;align-items:flex-start}
+.num{color:#2f7d0a;font-weight:600;font-size:70px;width:90px;flex:none}
+.bar{width:16px;border-radius:8px;background:#c9ff3d;align-self:stretch;flex:none}
+.helmet{width:150px;height:150px;margin-top:70px}
+.kv{font-size:70px;line-height:1.5;margin:40px 0}
+</style></head>
+<body data-default>
+
+<div class="page" id="p1">
+  <span class="tag">AI 协作 · 实操</span>
+  <div class="big">Claude 太贵,<br>还老封我号</div>
+  <p class="sm" style="margin-top:70px">所以我让它别干活了,<br>改当 <span class="hl">包工头</span></p>
+  <svg class="helmet" viewBox="0 0 40 40" fill="none" stroke="#2f7d0a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 28a15 15 0 0 1 30 0"/><path d="M2 28h36"/><path d="M20 13v-4"/></svg>
+</div>
+
+<div class="page" id="p2">
+  <span class="pg">02</span>
+  <div class="mid" style="margin-bottom:70px">舍不得啊</div>
+  <p class="li">长任务跑一趟,token 烧得肉疼</p>
+  <p class="li">账号还金贵,封一次缓一天</p>
+  <p class="li">这么贵的脑子,让它一行行写代码?</p>
+  <p class="li"><span class="hl">纯纯糟蹋</span></p>
+</div>
+
+<div class="page" id="p3">
+  <div class="big">那就让它,<br><span class="gn">只动嘴</span></div>
+  <div class="row" style="margin-top:110px;align-items:center">
+    <div style="flex:1;text-align:center"><div class="mid">动嘴</div><div class="sm" style="margin-top:20px">管活</div></div>
+    <div style="width:8px;align-self:stretch;background:#c9ff3d"></div>
+    <div style="flex:1;text-align:center"><div class="mid" style="color:#bbb">动手</div><div class="sm" style="margin-top:20px">干活</div></div>
+  </div>
+</div>
+
+<div class="page" id="p4">
+  <span class="pg">04</span>
+  <div class="mid" style="margin-bottom:70px">我这工地上,三个人</div>
+  <p class="kv"><span class="gn">Claude</span>　光指挥、验货、挑刺</p>
+  <p class="kv">Kimi　找资料、扒图、攒文案</p>
+  <p class="kv">Codex　写工具、写页面、写算法</p>
+  <p class="kv"><span class="gn">我</span>　啥也不会,复制粘贴(乐)</p>
+</div>
+
+<div class="page" id="p5">
+  <span class="pg">05</span>
+  <div class="mid">派活儿有个铁规矩</div>
+  <p class="sm" style="margin:24px 0 60px">让对方复制就能开干</p>
+  <div class="row">
+    <div class="bar"></div>
+    <div>
+      <p class="li" style="margin:30px 0">项目在哪、活叫啥、交哪</p>
+      <p class="li" style="margin:30px 0">背景说清(人家冷启动)</p>
+      <p class="li" style="margin:30px 0">每个功能,进什么出什么</p>
+      <p class="li" style="margin:30px 0">死规矩:不用 emoji、单文件</p>
+      <p class="li" style="margin:30px 0">自己先测,交活附截图</p>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="p6">
+  <span class="pg">06</span>
+  <div class="mid" style="margin-bottom:80px">交活了?<br>先别急着夸</div>
+  <div class="row" style="margin:34px 0"><span class="num">1</span><span class="li" style="margin:0">大小、字数、关键功能扫一眼</span></div>
+  <div class="row" style="margin:34px 0"><span class="num">2</span><span class="li" style="margin:0">本地打开,亲眼看</span></div>
+  <div class="row" style="margin:34px 0"><span class="num">3</span><span class="li" style="margin:0">灌测试数据,看输出对不对</span></div>
+  <div class="row" style="margin:34px 0"><span class="num">4</span><span class="li" style="margin:0">当初的死规矩一条条对</span></div>
+  <div class="row" style="margin:34px 0"><span class="num">5</span><span class="li" style="margin:0">列张表,过打勾没过打叉</span></div>
+</div>
+
+<div class="page" id="p7">
+  <span class="pg">07</span>
+  <div class="mid" style="margin-bottom:70px">没过?<br>返工单这么写</div>
+  <div class="row">
+    <div class="bar"></div>
+    <div>
+      <p class="li" style="margin:30px 0">开头:只改这几处,别的别碰</p>
+      <p class="li" style="margin:30px 0">哪坏了:现象→我要的→急不急</p>
+      <p class="li" style="margin:30px 0">改的词:<span class="hl">数据分析→数据</span></p>
+      <p class="li" style="margin:30px 0">过了的写"保留",防手贱</p>
+      <p class="li" style="margin:30px 0">末尾:你自己先跑一遍再交</p>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="p8">
+  <div class="big"><span class="hl">贵的</span>当监工<br><span class="hl">便宜的</span>搬砖</div>
+  <p class="sm" style="margin-top:90px">这套我用顺手了,<br>模板在前面几张,自取</p>
+  <p class="sm" style="color:#999;margin-top:70px">你那边谁当工头?评论区唠唠 ↓</p>
+</div>
+
+<script>
+if(location.hash){document.body.removeAttribute('data-default');}
+</script>
+</body></html>
